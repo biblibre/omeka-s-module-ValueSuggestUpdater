@@ -35,7 +35,8 @@ class Update extends AbstractJob
         $updatedResourcesIdsByType = [
             'items' => [],
             'media' => [],
-            'item_sets' => []
+            'item_sets' => [],
+            'value_annotations' => []
         ];
 
         foreach ($dataTypeNames as $dataTypeName) {
